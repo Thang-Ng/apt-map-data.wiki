@@ -2,7 +2,9 @@
 
 # Vietnam NCSC's Threat Actors Map Use Cases
 
-Below are some cases that can be used with this map.
+Link to the map: <https://apt.khonggianmang.vn/>
+
+This page contains using instructions that will help you interact with and use the Threat Actors map effectively.
 
 ## Basic usage
 
