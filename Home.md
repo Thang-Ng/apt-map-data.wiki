@@ -8,13 +8,13 @@ This page contains using instructions that will show you how to use the Threat A
 
 ## Basic usage
 
-### 1. Search for a country or a threat actor:
+### 1. Search for a country or a threat actor
 
 Use the **Search** bar located at the top of the map to search and select any particular country or threat actor that you are looking for. Please note that it may take some time to thoroughly index and load the data. For instance,  the word ```Vietnam``` is searched in the image below. The map will not only specifically give back the result of the country "Vietnam" but also any element that has information relating to the word "Vietnam" inside it. 
 
 ![image1](images/image1.png)
 
-### 2. Complex search:
+### 2. Complex search
 
 If you want to perform a more complicated search on the elements contained in the map, click the **Search** bar and then click the **rocket icon** to enter the Selector Builder. 
 
@@ -24,7 +24,7 @@ For example, a search on APT groups that target at least Vietnam and sector Fina
 
 ![image2](https://s3.amazonaws.com/cloud.kumu.io/accounts/240086/221254/c5411b95-8b3e-4562-a57b-12def7d02c0a.png)
 
-### 3. Focus on elements: 
+### 3. Focus on elements
 
 You can focus on elements by selecting them, right click, choose **Focus**, and then select either the option **Selected** or **Direct** or **Indirect** or **Extended**. 
 
@@ -40,7 +40,7 @@ SHIFT + CLICK: Toggle Selection
 Details of shortcut keys can be found in this link: https://docs.kumu.io/guides/shortcuts.html
 ```
 
-### 4. Customize the view of the map:
+### 4. Customize the view of the map
 
 To edit the default view of the map, click the **Settings** button and use the **Basic View Editor** to change characteristics of the view.
 
@@ -65,7 +65,7 @@ At the top of map, you can see a dropdown menu named **Filter by targeted countr
 ![image5](images/image5.png)
 ***Action:** Choose a threat actor to view its detailed information*
 
-### 2. Display threat actor(s) that target one or more than one sector
+### 2. Display threat actor(s) that target one or more than one sectors
 
 This case is implemented in a similar way to the first case but instead of choosing Filter by target country, select the dropdown menu named **Filter by targeted sector**.
 
