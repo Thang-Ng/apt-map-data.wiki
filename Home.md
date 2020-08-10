@@ -81,13 +81,13 @@ This map contains three types of IOCs: **URL, domain and IP address**. If you wa
 
 #### i. Basic search bar
 
-An example showing the search on the domain IOC "163-cn.org" is performed in the below image. We can see that only "Patchwork" has this piece of information and is the only result.
+An example showing a search on the domain IOC "163-cn.org" is performed in the below image. We can see that only "Patchwork" has this piece of information and is the only result.
 
 ![image6](images/image6.png)
 
 #### ii. Complex search
 
-If you want to perform a more complicated on more than one types of IOCs, you can use the **Selector Builder** as specified in point **2. Complex search** of **Basic Usage**. An example of searching threat actors encompassing domain IOC "officeproduces.com", IP IOC "149.28.156.153:443" and URL IOC "http://144.202.54.8" is demonstrated below.
+If you want to perform a more complicated search on more than one types of IOCs, you can use the **Selector Builder** as specified in point **2. Complex search** of **Basic Usage**. An example of searching threat actors encompassing domain IOC "officeproduces.com", IP IOC "149.28.156.153:443" and URL IOC "http://144.202.54.8" is demonstrated below.
 
 ![image7](images/image7.png)
 ***Action:** Build the selector*
